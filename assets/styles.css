@@ -81,7 +81,7 @@ footer :focus-visible{outline-color:#fff}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
   :root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#444;--red:#e6261f;--blue:#0a5cff}
-  @page{margin:14mm}
+  @page{size:A4;margin:14mm}
   *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   body{font-size:9.5pt;line-height:1.35}
   .top,.cover,.actions,.map,#especialidad,#expertise,.skip{display:none}
