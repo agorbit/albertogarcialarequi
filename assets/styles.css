@@ -39,6 +39,11 @@ nav a{padding:10px 0;text-decoration:none;font-weight:600}nav a:hover{text-decor
 .three .red{background:#c91c16;color:#fff}.three .blue{background:#0a5cff;color:#fff}.three .amber{background:#ffb400;color:#111}
 .three .ink{grid-column:1/-1;background:var(--ink);color:var(--bg);grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 48px}
 
+.paper{display:none}
+dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 56px}
+dt{font-size:20px;font-weight:750;line-height:1.3}
+dd{margin:6px 0 0}
+
 .jobs{list-style:none;padding:0}
 .jobs>li{--a:var(--red);--b:var(--a);--c:var(--b);display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 72px;padding-bottom:38px;position:relative}
 .jobs>.blue{--a:var(--blue)}.jobs>.amber{--a:var(--amber)}
@@ -62,7 +67,7 @@ footer p{font-size:clamp(18px,2vw,24px);font-weight:600;padding-block:5px;overfl
 footer :focus-visible{outline-color:#fff}
 
 @media(max-width:900px){
-  .intro,.three,.three .ink{grid-template-columns:minmax(0,1fr)}
+  .intro,.three,.three .ink,dl{grid-template-columns:minmax(0,1fr)}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wide{display:none}.tall{display:block}
 }
@@ -79,11 +84,13 @@ footer :focus-visible{outline-color:#fff}
   body{font-size:9.5pt;line-height:1.35}
   .top,.actions,.map,#especialidad,.skip{display:none}
   .band{padding:0 0 14pt}
-  .intro{grid-template-columns:minmax(0,1fr);gap:8pt}
-  h1{font-size:26pt}h2{font-size:16pt;margin-bottom:8pt;break-after:avoid}h3,.facts h3{font-size:11.5pt}.lead{font-size:11pt}
-  .jobs>li{grid-template-columns:105pt minmax(0,1fr);gap:0 12pt;padding:0 0 7pt;break-inside:avoid}
+  .intro,.jobs,.jobs>li,.facts,dl{display:block}
+  .paper{display:block;margin:4pt 0 6pt;font-weight:600}
+  dl>div{margin-bottom:3pt}dt,dd{display:inline;font-size:inherit}dt::after{content:": "}
+  h1,h2{letter-spacing:0;word-spacing:.06em}h1{font-size:26pt}h2{font-size:16pt;margin-bottom:8pt;break-after:avoid}h3,.facts h3{font-size:11.5pt}.lead{font-size:11pt}
+  .jobs>li{padding:0 0 7pt;break-inside:avoid}
   .jobs>li::before,.jobs>li::after{display:none}
   .jobs ul{margin-top:2pt;max-width:none}.jobs ul li+li{margin-top:0}.lead{max-width:none}
-  .facts{grid-template-columns:1.5fr 1.1fr 1.3fr .7fr;gap:14pt}.facts>div{break-inside:avoid}.facts p{margin-top:5pt}
-  footer{background:none;color:#111}footer h2{display:none}footer p{font-size:10.5pt;padding:0}
+  .facts>div{break-inside:avoid;margin-bottom:8pt}.facts h3{border:0;padding:0}.facts p{margin-top:2pt}
+  footer{display:none}
 }
