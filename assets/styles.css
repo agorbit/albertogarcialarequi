@@ -46,6 +46,10 @@ dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 
 dt{font-size:20px;font-weight:750;line-height:1.3}
 dd{margin:6px 0 0}
 
+.case{background:#0a5cff;color:#fff}
+.case h2{margin-bottom:10px}.case h3{font-size:clamp(20px,2vw,26px);margin-bottom:22px}
+.case dl+h3{margin-top:36px;padding-top:32px;border-top:2px solid rgba(255,255,255,.45)}
+
 .jobs{list-style:none;padding:0}
 .jobs>li{--a:var(--red);--b:var(--a);--c:var(--b);display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 72px;padding-bottom:38px;position:relative}
 .jobs>.blue{--a:var(--blue)}.jobs>.amber{--a:var(--amber)}
@@ -83,17 +87,19 @@ footer :focus-visible{outline-color:#fff}
   :root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#444;--red:#e6261f;--blue:#0a5cff}
   @page{size:A4;margin:12mm}
   *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
-  body{font-size:9.5pt;line-height:1.35}
+  body{font-size:9.2pt;line-height:1.33}
   .top,.cover,.actions,.map,#especialidad,#expertise,.skip{display:none}
-  .band{padding:0 0 9pt}
+  .band{padding:0 0 7pt}
   .intro,.jobs,.jobs>li,.facts,dl{display:block}
   .paper{display:block;margin:4pt 0 6pt;font-weight:600}
-  dl>div{margin-bottom:3pt}dt,dd{display:inline;font-size:inherit}dt::after{content:": "}
-  h1,h2{letter-spacing:0;word-spacing:.06em}h1{font-size:26pt}h2{font-size:16pt;margin-bottom:5pt;break-after:avoid}h3,.facts h3{font-size:11.5pt}.lead{font-size:10pt}
+  dl>div{margin-bottom:1.5pt}dt,dd{display:inline;font-size:inherit}dt::after{content:": "}
+  h1,h2{letter-spacing:0;word-spacing:.06em}h1{font-size:26pt}h2{font-size:14pt;margin-bottom:3pt;break-after:avoid}h3,.facts h3{font-size:11.5pt}.lead{font-size:10pt}
   .jobs>li>div{display:contents}.when{flex:0 0 98pt;line-height:1.6}.jobs h3{flex:1}.org,.jobs ul{flex:0 0 100%}
+  .facts>div:nth-child(n+2) p{display:inline}.facts>div:nth-child(n+2) p+p::before{content:"| "}
   .facts br{display:none}.facts b::after{content:": "}
   .jobs>li{position:static;display:flex;flex-wrap:wrap;gap:0;padding:0 0 5pt;break-inside:avoid}
   .jobs>li::before,.jobs>li::after{display:none}
+  .case{background:none;color:#111}.case h2{margin-bottom:3pt}.case h3{font-size:11.5pt;margin-bottom:1pt}.case dl+h3{margin-top:4pt;padding-top:0;border:0}
   .jobs ul{margin-top:2pt;max-width:none}.jobs ul li+li{margin-top:0}.lead{max-width:none}
   .facts>div{break-inside:avoid;margin-bottom:5pt}.facts h3{border:0;padding:0}.facts p{margin-top:2pt}
   footer{display:none}
